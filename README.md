@@ -14,5 +14,4 @@
 5. **Build Docker image:** Runs `docker build` to confirm the `Dockerfile` succeeds.
 
 ## Pipeline Screenshots
-- **Failed Run (intentional broken test on a branch):** *(upload/paste screenshot here)*
-- **Passing Run (green build on `main`):** *(upload/paste screenshot here)*
+<img width="1902" height="917" alt="Screenshot 2026-12-22 214328" src="https://github.com/user-attachments/assets/60b45abb-d3e9-41f5-8cf1-80fb160cf700" />
