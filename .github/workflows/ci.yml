@@ -28,4 +28,4 @@ jobs:
         run: pytest -v
 
       - name: Build Docker image
-        run: docker build -t task4-cicd-app:latest
+        run: docker build -t task4-cicd-app:latest . 
